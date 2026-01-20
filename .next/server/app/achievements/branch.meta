@@ -1,0 +1,16 @@
+{
+  "headers": {
+    "x-nextjs-stale-time": "300",
+    "x-nextjs-prerender": "1",
+    "x-next-cache-tags": "_N_T_/layout,_N_T_/achievements/layout,_N_T_/achievements/branch/layout,_N_T_/achievements/branch/page,_N_T_/achievements/branch"
+  },
+  "segmentPaths": [
+    "/_tree",
+    "/_full",
+    "/achievements/branch/__PAGE__",
+    "/achievements/branch",
+    "/achievements",
+    "/_index",
+    "/_head"
+  ]
+}

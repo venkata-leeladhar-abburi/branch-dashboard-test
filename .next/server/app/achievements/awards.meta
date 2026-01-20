@@ -1,0 +1,16 @@
+{
+  "headers": {
+    "x-nextjs-stale-time": "300",
+    "x-nextjs-prerender": "1",
+    "x-next-cache-tags": "_N_T_/layout,_N_T_/achievements/layout,_N_T_/achievements/awards/layout,_N_T_/achievements/awards/page,_N_T_/achievements/awards"
+  },
+  "segmentPaths": [
+    "/_tree",
+    "/_full",
+    "/achievements/awards/__PAGE__",
+    "/achievements/awards",
+    "/achievements",
+    "/_index",
+    "/_head"
+  ]
+}

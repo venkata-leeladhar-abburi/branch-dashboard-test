@@ -1,0 +1,5 @@
+{
+  "/api/auth/[...nextauth]/route": "app/api/auth/[...nextauth]/route.js",
+  "/events/page": "app/events/page.js",
+  "/page": "app/page.js"
+}

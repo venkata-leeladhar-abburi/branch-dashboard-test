@@ -1,0 +1,16 @@
+{
+  "headers": {
+    "x-nextjs-stale-time": "300",
+    "x-nextjs-prerender": "1",
+    "x-next-cache-tags": "_N_T_/layout,_N_T_/sports/layout,_N_T_/sports/match-scheduling/layout,_N_T_/sports/match-scheduling/page,_N_T_/sports/match-scheduling"
+  },
+  "segmentPaths": [
+    "/_tree",
+    "/_full",
+    "/sports/match-scheduling/__PAGE__",
+    "/sports/match-scheduling",
+    "/sports",
+    "/_index",
+    "/_head"
+  ]
+}

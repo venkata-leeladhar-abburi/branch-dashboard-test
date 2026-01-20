@@ -1,0 +1,16 @@
+{
+  "headers": {
+    "x-nextjs-stale-time": "300",
+    "x-nextjs-prerender": "1",
+    "x-next-cache-tags": "_N_T_/layout,_N_T_/sports/layout,_N_T_/sports/bracket/layout,_N_T_/sports/bracket/page,_N_T_/sports/bracket"
+  },
+  "segmentPaths": [
+    "/_tree",
+    "/_full",
+    "/sports/bracket/__PAGE__",
+    "/sports/bracket",
+    "/sports",
+    "/_index",
+    "/_head"
+  ]
+}

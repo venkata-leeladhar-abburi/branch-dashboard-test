@@ -1,0 +1,16 @@
+{
+  "headers": {
+    "x-nextjs-stale-time": "300",
+    "x-nextjs-prerender": "1",
+    "x-next-cache-tags": "_N_T_/layout,_N_T_/registrations/layout,_N_T_/registrations/pending/layout,_N_T_/registrations/pending/page,_N_T_/registrations/pending"
+  },
+  "segmentPaths": [
+    "/_tree",
+    "/_full",
+    "/registrations/pending/__PAGE__",
+    "/registrations/pending",
+    "/registrations",
+    "/_index",
+    "/_head"
+  ]
+}

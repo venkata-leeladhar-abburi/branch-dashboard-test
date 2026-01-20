@@ -1,0 +1,16 @@
+{
+  "headers": {
+    "x-nextjs-stale-time": "300",
+    "x-nextjs-prerender": "1",
+    "x-next-cache-tags": "_N_T_/layout,_N_T_/sports/layout,_N_T_/sports/results/layout,_N_T_/sports/results/page,_N_T_/sports/results"
+  },
+  "segmentPaths": [
+    "/_tree",
+    "/_full",
+    "/sports/results/__PAGE__",
+    "/sports/results",
+    "/sports",
+    "/_index",
+    "/_head"
+  ]
+}
